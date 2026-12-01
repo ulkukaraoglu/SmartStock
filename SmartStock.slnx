@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="SmartStock.Business/SmartStock.Business.csproj" />
+  <Project Path="SmartStock.Data/SmartStock.Data.csproj" />
+  <Project Path="SmartStock.Entities/SmartStock.Entities.csproj" />
+  <Project Path="SmartStock.UI/SmartStock.UI.csproj" />
+</Solution>
