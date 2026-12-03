@@ -28,12 +28,68 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.components = new System.ComponentModel.Container();
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
-            this.Text = "FrmCategoryEdit";
+            lblCategoryName = new DevExpress.XtraEditors.LabelControl();
+            txtCategoryName = new DevExpress.XtraEditors.TextEdit();
+            btnUpdate = new DevExpress.XtraEditors.SimpleButton();
+            btnCancel = new DevExpress.XtraEditors.SimpleButton();
+            ((System.ComponentModel.ISupportInitialize)txtCategoryName.Properties).BeginInit();
+            SuspendLayout();
+            // 
+            // lblCategoryName
+            // 
+            lblCategoryName.Location = new Point(27, 42);
+            lblCategoryName.Name = "lblCategoryName";
+            lblCategoryName.Size = new Size(69, 16);
+            lblCategoryName.TabIndex = 0;
+            lblCategoryName.Text = "Kategori Adı";
+            // 
+            // txtCategoryName
+            // 
+            txtCategoryName.Location = new Point(27, 82);
+            txtCategoryName.Name = "txtCategoryName";
+            txtCategoryName.Size = new Size(156, 22);
+            txtCategoryName.TabIndex = 1;
+            // 
+            // btnUpdate
+            // 
+            btnUpdate.Location = new Point(43, 155);
+            btnUpdate.Name = "btnUpdate";
+            btnUpdate.Size = new Size(118, 36);
+            btnUpdate.TabIndex = 2;
+            btnUpdate.Text = "Güncelle";
+            // 
+            // btnCancel
+            // 
+            btnCancel.Location = new Point(180, 155);
+            btnCancel.Name = "btnCancel";
+            btnCancel.Size = new Size(118, 36);
+            btnCancel.TabIndex = 3;
+            btnCancel.Text = "İptal";
+            // 
+            // FrmCategoryEdit
+            // 
+            AutoScaleDimensions = new SizeF(8F, 20F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(432, 203);
+            Controls.Add(btnCancel);
+            Controls.Add(btnUpdate);
+            Controls.Add(txtCategoryName);
+            Controls.Add(lblCategoryName);
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "FrmCategoryEdit";
+            StartPosition = FormStartPosition.CenterScreen;
+            Text = "Kategori Düzenle";
+            ((System.ComponentModel.ISupportInitialize)txtCategoryName.Properties).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
         }
 
         #endregion
+
+        private DevExpress.XtraEditors.LabelControl lblCategoryName;
+        private DevExpress.XtraEditors.TextEdit txtCategoryName;
+        private DevExpress.XtraEditors.SimpleButton btnUpdate;
+        private DevExpress.XtraEditors.SimpleButton btnCancel;
     }
 }

@@ -41,6 +41,7 @@ namespace SmartStock.UI.Forms
 
                 var categories = await dbContext.Categories
                     .AsNoTracking()
+                    .Where(c => c.IsActive)
                     .OrderBy(c => c.CategoryName)
                     .Select(c => c.CategoryName)
                     .ToListAsync();
