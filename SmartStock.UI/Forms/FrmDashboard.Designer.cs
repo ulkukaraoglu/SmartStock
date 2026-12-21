@@ -64,6 +64,7 @@
             lblTotalProductsValue = new DevExpress.XtraEditors.LabelControl();
             lblTotalProductsTitle = new DevExpress.XtraEditors.LabelControl();
             lblDashboardTitle = new DevExpress.XtraEditors.LabelControl();
+            btnStockStatus = new DevExpress.XtraEditors.SimpleButton();
             ((System.ComponentModel.ISupportInitialize)pnlSidebar).BeginInit();
             pnlSidebar.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pnlHeader).BeginInit();
@@ -87,6 +88,7 @@
             pnlSidebar.Appearance.BackColor = Color.FromArgb(35, 48, 65);
             pnlSidebar.Appearance.Options.UseBackColor = true;
             pnlSidebar.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
+            pnlSidebar.Controls.Add(btnStockStatus);
             pnlSidebar.Controls.Add(btnUsers);
             pnlSidebar.Controls.Add(btnReports);
             pnlSidebar.Controls.Add(btnPurchases);
@@ -111,7 +113,7 @@
             btnUsers.Appearance.Options.UseFont = true;
             btnUsers.AppearancePressed.ForeColor = Color.White;
             btnUsers.AppearancePressed.Options.UseForeColor = true;
-            btnUsers.Location = new Point(15, 500);
+            btnUsers.Location = new Point(15, 542);
             btnUsers.LookAndFeel.UseDefaultLookAndFeel = false;
             btnUsers.Name = "btnUsers";
             btnUsers.Size = new Size(210, 42);
@@ -126,7 +128,7 @@
             btnReports.Appearance.Options.UseFont = true;
             btnReports.AppearancePressed.ForeColor = Color.White;
             btnReports.AppearancePressed.Options.UseForeColor = true;
-            btnReports.Location = new Point(15, 450);
+            btnReports.Location = new Point(15, 494);
             btnReports.LookAndFeel.UseDefaultLookAndFeel = false;
             btnReports.Name = "btnReports";
             btnReports.Size = new Size(210, 42);
@@ -141,7 +143,7 @@
             btnPurchases.Appearance.Options.UseFont = true;
             btnPurchases.AppearancePressed.ForeColor = Color.White;
             btnPurchases.AppearancePressed.Options.UseForeColor = true;
-            btnPurchases.Location = new Point(15, 400);
+            btnPurchases.Location = new Point(15, 446);
             btnPurchases.LookAndFeel.UseDefaultLookAndFeel = false;
             btnPurchases.Name = "btnPurchases";
             btnPurchases.Size = new Size(210, 42);
@@ -177,6 +179,7 @@
             btnSuppliers.Size = new Size(210, 42);
             btnSuppliers.TabIndex = 4;
             btnSuppliers.Text = "Tedarikçi Yönetimi";
+            btnSuppliers.Click += btnSuppliers_Click;
             // 
             // btnWarehouses
             // 
@@ -192,6 +195,7 @@
             btnWarehouses.Size = new Size(210, 42);
             btnWarehouses.TabIndex = 3;
             btnWarehouses.Text = "Depo Yönetimi";
+            btnWarehouses.Click += btnWarehouses_Click;
             // 
             // btnCategories
             // 
@@ -534,6 +538,21 @@
             lblDashboardTitle.TabIndex = 0;
             lblDashboardTitle.Text = "Stok Genel Durumu";
             // 
+            // btnStockStatus
+            // 
+            btnStockStatus.Appearance.BackColor = Color.FromArgb(55, 75, 100);
+            btnStockStatus.Appearance.Font = new Font("Segoe UI", 10F);
+            btnStockStatus.Appearance.Options.UseBackColor = true;
+            btnStockStatus.Appearance.Options.UseFont = true;
+            btnStockStatus.AppearancePressed.ForeColor = Color.White;
+            btnStockStatus.AppearancePressed.Options.UseForeColor = true;
+            btnStockStatus.Location = new Point(15, 398);
+            btnStockStatus.LookAndFeel.UseDefaultLookAndFeel = false;
+            btnStockStatus.Name = "btnStockStatus";
+            btnStockStatus.Size = new Size(210, 42);
+            btnStockStatus.TabIndex = 9;
+            btnStockStatus.Text = "Stok Durumu";
+            // 
             // FrmDashboard
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -610,5 +629,6 @@
         private DevExpress.XtraGrid.Columns.GridColumn gridColumn3;
         private DevExpress.XtraGrid.Columns.GridColumn gridColumn4;
         private DevExpress.XtraGrid.Columns.GridColumn gridColumn5;
+        private DevExpress.XtraEditors.SimpleButton btnStockStatus;
     }
 }

@@ -20,6 +20,10 @@ namespace SmartStock.UI.Forms
                 await LoadRecentMovementsAsync();
                 await LoadDashboardStatsAsync();
             };
+
+            btnStockMovements.Click += btnStockMovements_Click;
+            btnStockStatus.Click += btnStockStatus_Click;
+            btnPurchases.Click += btnPurchases_Click;
         }
 
         private async Task LoadRecentMovementsAsync()
@@ -57,7 +61,6 @@ namespace SmartStock.UI.Forms
                     MessageBoxIcon.Error);
             }
         }
-
 
         private async Task LoadDashboardStatsAsync()
         {
@@ -98,13 +101,43 @@ namespace SmartStock.UI.Forms
 
         private void btnProducts_Click(object sender, EventArgs e)
         {
-            FrmProducts frmProducts = new FrmProducts();
+            using FrmProducts frmProducts = new FrmProducts();
             frmProducts.ShowDialog();
         }
 
         private void btnCategories_Click(object sender, EventArgs e)
         {
             using FrmCategories frm = new FrmCategories();
+            frm.ShowDialog();
+        }
+
+        private void btnWarehouses_Click(object sender, EventArgs e)
+        {
+            using FrmWarehouses frm = new FrmWarehouses();
+            frm.ShowDialog();
+        }
+
+        private void btnSuppliers_Click(object sender, EventArgs e)
+        {
+            using FrmSuppliers frm = new FrmSuppliers();
+            frm.ShowDialog();
+        }
+
+        private void btnStockMovements_Click(object sender, EventArgs e)
+        {
+            using FrmStockMovements frm = new FrmStockMovements();
+            frm.ShowDialog();
+        }
+
+        private void btnStockStatus_Click(object sender, EventArgs e)
+        {
+            using FrmStockStatus frm = new FrmStockStatus();
+            frm.ShowDialog();
+        }
+
+        private void btnPurchases_Click(object sender, EventArgs e)
+        {
+            using FrmPurchaseOrders frm = new FrmPurchaseOrders();
             frm.ShowDialog();
         }
     }
