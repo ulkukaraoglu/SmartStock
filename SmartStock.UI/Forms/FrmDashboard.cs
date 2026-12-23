@@ -24,6 +24,7 @@ namespace SmartStock.UI.Forms
             btnStockMovements.Click += btnStockMovements_Click;
             btnStockStatus.Click += btnStockStatus_Click;
             btnPurchases.Click += btnPurchases_Click;
+            btnReports.Click += btnReports_Click;
         }
 
         private async Task LoadRecentMovementsAsync()
@@ -138,6 +139,12 @@ namespace SmartStock.UI.Forms
         private void btnPurchases_Click(object sender, EventArgs e)
         {
             using FrmPurchaseOrders frm = new FrmPurchaseOrders();
+            frm.ShowDialog();
+        }
+
+        private void btnReports_Click(object sender, EventArgs e)
+        {
+            using FrmReports frm = new FrmReports();
             frm.ShowDialog();
         }
     }
